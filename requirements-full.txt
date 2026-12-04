@@ -1,0 +1,7 @@
+-r requirements.txt
+# Semantic text search + CLIP photo search (ONNX, no PyTorch; models download once)
+fastembed>=0.3
+# Local speech-to-text for audio files
+faster-whisper>=1.0
+# Word documents
+python-docx>=1.1

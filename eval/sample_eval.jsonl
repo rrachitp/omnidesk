@@ -1,0 +1,26 @@
+{"question": "What is the monthly rent for the shop?", "modality": "document", "sources": ["lease_agreement.md"], "keywords": ["2,850"]}
+{"question": "Who is responsible for repairing the HVAC system?", "modality": "document", "sources": ["lease_agreement.md"], "keywords": ["landlord"]}
+{"question": "How much notice is needed to end the lease?", "modality": "document", "sources": ["lease_agreement.md"], "keywords": ["90 days"]}
+{"question": "What are the payment terms in the flour supply contract?", "modality": "document", "sources": ["supplier_contract_millstone.md"], "keywords": ["net 30"]}
+{"question": "Until when are Millstone's prices locked?", "modality": "document", "sources": ["supplier_contract_millstone.md"], "keywords": ["30 June 2027"]}
+{"question": "On which days does flour get delivered?", "modality": "document", "sources": ["supplier_contract_millstone.md"], "keywords": ["Tuesdays", "Fridays"]}
+{"question": "How many paid holiday days do full-time staff get?", "modality": "document", "sources": ["staff_handbook.md"], "keywords": ["20"]}
+{"question": "What temperature must the fridges stay below?", "modality": "document", "sources": ["staff_handbook.md"], "keywords": ["4 °C"]}
+{"question": "What time does the bakery open?", "modality": "document", "sources": ["staff_handbook.md"], "keywords": ["6:30"]}
+{"question": "How long should the sourdough bulk ferment?", "modality": "document", "sources": ["sourdough_recipe.md"], "keywords": ["4.5 hours"]}
+{"question": "What oven temperature does the sourdough recipe use?", "modality": "document", "sources": ["sourdough_recipe.md"], "keywords": ["250"]}
+{"question": "What was the total on the Millstone flour receipt?", "modality": "image", "sources": ["receipt_millstone_2026-11-14.png"], "keywords": ["1,100.00"]}
+{"question": "What is the guest WiFi password?", "modality": "image", "sources": ["IMG_2102.png"], "keywords": ["crumb2026"]}
+{"question": "When is the summer berry festival?", "modality": "image", "sources": ["event_flyer.png"], "keywords": ["18 July"]}
+{"question": "What were our Q1 goals on the whiteboard?", "modality": "image", "sources": ["whiteboard_planning.png"], "keywords": ["rye"]}
+{"question": "Show me the photo of the shop at sunset", "modality": "image", "sources": ["IMG_1987.png"], "keywords": ["sunset"]}
+{"question": "Find the picture of the cardamom buns", "modality": "image", "sources": ["IMG_1930.png"], "keywords": ["cardamom"]}
+{"question": "Which photo shows the oven error code?", "modality": "image", "sources": ["IMG_2041.png"], "keywords": ["E07"]}
+{"question": "Find the purple poster", "modality": "image", "sources": ["event_flyer.png"], "keywords": ["BERRY"]}
+{"question": "What did we decide about Christmas opening hours in the meeting?", "modality": "audio", "sources": ["staff_meeting_2026-11-03.vtt"], "keywords": ["December 24th"]}
+{"question": "Who agreed to order the extra flour?", "modality": "audio", "sources": ["staff_meeting_2026-11-03.vtt"], "keywords": ["Tom"]}
+{"question": "What price did we agree for the cardamom buns in the meeting?", "modality": "audio", "sources": ["staff_meeting_2026-11-03.vtt"], "keywords": ["4.50"]}
+{"question": "What did Raj say about next year's flour prices on the call?", "modality": "audio", "sources": ["call_millstone_supplier.vtt"], "keywords": ["38.50"]}
+{"question": "When is the Christmas week flour delivery?", "modality": "audio", "sources": ["call_millstone_supplier.vtt"], "keywords": ["Wednesday"]}
+{"question": "How much did the oven repair cost according to my voice memo?", "modality": "audio", "sources": ["voice_memo_oven_repair.vtt"], "keywords": ["340"]}
+{"question": "What is the technician's phone number?", "modality": "audio", "sources": ["voice_memo_oven_repair.vtt"], "keywords": ["555-0142"]}
